@@ -333,3 +333,18 @@ window.addEventListener("load", () => {
     animateValue("classCount", 25, "+");
     animateValue("ratingCount", 5, "★");
 });
+
+// ================= MOBILE MENU =================
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+if(menuToggle){
+
+menuToggle.onclick = function(){
+
+navLinks.classList.toggle("active");
+
+}
+
+}

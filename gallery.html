@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KidVerse Gallery</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="./css/style.css">
+
+<link rel="stylesheet" href="./css/animation.css">
+
+<link rel="stylesheet" href="./css/responsive.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<!-- NAVBAR -->
+
+
+<nav>
+
+<div class="logo">
+🌈 KidVerse
+</div>
+
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="facilities.html">Facilities</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="admission.html">Admission</a></li>
+
+<li><a href="teacher.html">Teacher</a></li>
+
+<li><a href="parent.html">Parent</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+
+
+
+
+<!-- HERO -->
+
+
+<section class="hero">
+
+
+<div class="hero-content">
+
+
+<h1>
+
+Our
+
+<span>
+Happy Moments
+</span>
+
+</h1>
+
+
+<p>
+
+Explore our classrooms, activities and joyful learning environment.
+
+</p>
+
+
+</div>
+
+
+<div class="hero-image">
+
+
+<img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9">
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- GALLERY -->
+
+
+<section>
+
+
+<h2>
+🎨 KidVerse Activities Gallery
+</h2>
+
+
+
+<div class="gallery-filter">
+
+
+<button onclick="filterGallery('all')">
+All
+</button>
+
+
+<button onclick="filterGallery('classroom')">
+Classroom
+</button>
+
+
+<button onclick="filterGallery('activity')">
+Activities
+</button>
+
+
+<button onclick="filterGallery('event')">
+Events
+</button>
+
+
+</div>
+
+
+
+
+
+
+<div class="gallery-container">
+
+
+
+<div class="gallery-card classroom">
+
+<img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9">
+
+<h3>
+Creative Classroom
+</h3>
+
+</div>
+
+
+
+
+
+<div class="gallery-card activity">
+
+<img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb">
+
+<h3>
+Kids Learning
+</h3>
+
+</div>
+
+
+
+
+
+<div class="gallery-card activity">
+
+
+<img src="https://images.unsplash.com/photo-1602030028438-4cf153cbae9e">
+
+
+<h3>
+Art Activity
+</h3>
+
+
+</div>
+
+
+
+
+
+<div class="gallery-card event">
+
+
+<img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b">
+
+
+<h3>
+Annual Day
+</h3>
+
+
+</div>
+
+
+
+
+
+<div class="gallery-card classroom">
+
+
+<img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+
+
+<h3>
+Smart Classroom
+</h3>
+
+
+</div>
+
+
+
+
+
+<div class="gallery-card event">
+
+
+<img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1">
+
+
+<h3>
+Fun Activities
+</h3>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+<!-- IMAGE POPUP -->
+
+
+<div id="imagePopup">
+
+
+<img id="popupImage">
+
+
+</div>
+
+
+
+
+
+
+<footer>
+
+
+<h2>
+🌈 KidVerse Play School
+</h2>
+
+
+<p>
+Designed & Developed by AISHWARYA K
+</p>
+
+
+<p>
+SEA College of Engineering
+</p>
+
+
+</footer>
+
+<!-- ================= AI CHATBOT ================= -->
+
+
+<button id="chatBtn" class="chat-btn">
+
+🤖
+
+</button>
+
+
+
+<div id="chatBox" class="chat-box">
+
+
+<div class="chat-header">
+
+
+<div class="ai-title">
+
+🤖 KidVerse AI Buddy
+
+<span>
+Smart Learning Assistant 🌈
+</span>
+
+
+</div>
+
+
+
+<button id="closeChat" class="close-btn">
+
+×
+
+</button>
+
+
+</div>
+
+
+
+
+<div id="chatBody" class="chat-body">
+
+
+<div class="bot-message">
+
+👋 Hello Parent!
+
+<br><br>
+
+I am KidVerse AI Buddy.
+
+<br>
+
+Ask me about Admission, Fees, Teachers and Activities.
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="quick-buttons">
+
+
+<button onclick="quickAsk('Admission')">
+Admission
+</button>
+
+
+<button onclick="quickAsk('Fees')">
+Fees
+</button>
+
+
+<button onclick="quickAsk('Teacher')">
+Teacher
+</button>
+
+
+<button onclick="quickAsk('Activities')">
+Activities
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="chat-input">
+
+
+<input id="userMessage" 
+placeholder="Ask something...">
+
+
+<button id="sendBtn">
+
+➤
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+<script src="./js/chatbot.js"></script>
+
+<script src="./js/script.js"></script>
+
+
+</body>
+
+</html>

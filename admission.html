@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>KidVerse Admission</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap"
+rel="stylesheet">
+
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+
+<link rel="stylesheet" href="./css/style.css">
+
+<link rel="stylesheet" href="./css/admission.css">
+
+<link rel="stylesheet" href="./css/responsive.css">
+
+
+</head>
+
+
+<body>
+
+
+
+
+<!-- NAVBAR -->
+
+
+<nav>
+
+
+<div class="logo">
+
+🎈 KidVerse
+
+</div>
+
+
+
+<ul>
+
+
+<li>
+<a href="index.html">
+Home
+</a>
+</li>
+
+
+<li>
+<a href="about.html">
+About
+</a>
+</li>
+
+
+<li>
+<a href="admission.html">
+Admission
+</a>
+</li>
+
+
+<li>
+<a href="contact.html">
+Contact
+</a>
+</li>
+
+
+</ul>
+
+
+</nav>
+
+
+
+
+
+
+
+
+
+<!-- HERO -->
+
+
+<section class="admission-hero">
+
+
+<div>
+
+
+<h1>
+
+Start Your Child's Learning Journey 🚀
+
+</h1>
+
+
+<p>
+
+Join KidVerse and give your child a joyful learning experience.
+
+</p>
+
+
+</div>
+
+
+<img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ADMISSION FORM -->
+
+
+<section>
+
+
+<h2>
+
+📝 Online Admission Form
+
+</h2>
+
+
+
+
+<div class="admission-container">
+
+
+<form>
+
+
+
+<h3>
+
+👧 Child Information
+
+</h3>
+
+
+
+<div class="form-grid">
+
+
+<input type="text"
+placeholder="Child Name">
+
+
+<input type="date"
+placeholder="Date of Birth">
+
+
+<select>
+
+<option>
+
+Select Class
+
+</option>
+
+<option>
+
+Play Group
+
+</option>
+
+
+<option>
+
+Nursery
+
+</option>
+
+
+<option>
+
+LKG
+
+</option>
+
+
+<option>
+
+UKG
+
+</option>
+
+
+</select>
+
+
+<input type="text"
+placeholder="Previous School (If Any)">
+
+
+</div>
+
+
+
+
+
+
+
+<h3>
+
+👨‍👩‍👧 Parent Information
+
+</h3>
+
+
+
+
+<div class="form-grid">
+
+
+<input type="text"
+placeholder="Father Name">
+
+
+<input type="text"
+placeholder="Mother Name">
+
+
+<input type="email"
+placeholder="Parent Email">
+
+
+<input type="tel"
+placeholder="Mobile Number">
+
+
+</div>
+
+
+
+
+
+
+
+
+<h3>
+
+🏠 Address Details
+
+</h3>
+
+
+
+<textarea rows="4"
+placeholder="Complete Address">
+
+</textarea>
+
+
+
+
+
+
+
+
+<h3>
+
+❤️ Health Information
+
+</h3>
+
+
+
+<textarea rows="3"
+placeholder="Medical Information / Allergies">
+
+</textarea>
+
+
+
+
+
+
+
+
+<h3>
+
+📂 Documents
+
+</h3>
+
+
+<div class="upload-box">
+
+
+<label>
+
+Upload Child Photo
+
+</label>
+
+
+<input type="file">
+
+
+
+<label>
+
+Upload Birth Certificate
+
+</label>
+
+
+<input type="file">
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="agreement">
+
+
+<input type="checkbox">
+
+
+<p>
+
+I confirm that all information provided is correct.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<button type="submit">
+
+Submit Admission Application
+
+</button>
+
+
+
+</form>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+
+<footer>
+
+
+<h2>
+
+🌈 KidVerse Play School
+
+</h2>
+
+
+<p>
+
+Designed & Developed By AISHWARYA K
+
+</p>
+
+
+<p>
+
+SEA College of Engineering
+
+</p>
+
+
+</footer>
+
+
+
+<!-- ================= AI CHATBOT ================= -->
+
+
+<button id="chatBtn" class="chat-btn">
+
+🤖
+
+</button>
+
+
+
+<div id="chatBox" class="chat-box">
+
+
+<div class="chat-header">
+
+
+<div class="ai-title">
+
+🤖 KidVerse AI Buddy
+
+<span>
+Smart Learning Assistant 🌈
+</span>
+
+
+</div>
+
+
+
+<button id="closeChat" class="close-btn">
+
+×
+
+</button>
+
+
+</div>
+
+
+
+
+<div id="chatBody" class="chat-body">
+
+
+<div class="bot-message">
+
+👋 Hello Parent!
+
+<br><br>
+
+I am KidVerse AI Buddy.
+
+<br>
+
+Ask me about Admission, Fees, Teachers and Activities.
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="quick-buttons">
+
+
+<button onclick="quickAsk('Admission')">
+Admission
+</button>
+
+
+<button onclick="quickAsk('Fees')">
+Fees
+</button>
+
+
+<button onclick="quickAsk('Teacher')">
+Teacher
+</button>
+
+
+<button onclick="quickAsk('Activities')">
+Activities
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="chat-input">
+
+
+<input id="userMessage" 
+placeholder="Ask something...">
+
+
+<button id="sendBtn">
+
+➤
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+<script src="./js/chatbot.js"></script>
+
+
+<script src="./js/admission.js"></script>
+
+
+</body>
+
+
+</html>

@@ -1,0 +1,541 @@
+/* =====================================
+   KidVerse Premium Animations
+   Designed & Developed by AISHWARYA K
+   SEA College of Engineering
+===================================== */
+
+
+/* ================= LOADER ================= */
+
+
+#loader{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100vh;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    z-index:9999;
+
+    animation:hideLoader 3s forwards;
+
+}
+
+
+
+#loader h1{
+
+    font-size:45px;
+
+    animation:pulse 1.5s infinite;
+
+}
+
+
+
+#loader p{
+
+    color:#6c5ce7;
+
+    font-size:20px;
+
+}
+
+
+
+.rainbow{
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    background:
+
+    linear-gradient(
+
+    45deg,
+
+    #ff6b81,
+
+    #ffe66d,
+
+    #6c5ce7,
+
+    #00cec9
+
+    );
+
+    animation:rotate 2s linear infinite;
+
+}
+
+
+
+@keyframes hideLoader{
+
+    0%{
+
+        opacity:1;
+
+    }
+
+
+    90%{
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        opacity:0;
+
+        visibility:hidden;
+
+    }
+
+}
+
+
+
+
+
+@keyframes rotate{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+
+
+
+
+@keyframes pulse{
+
+
+50%{
+
+transform:scale(1.1);
+
+}
+
+
+}
+
+
+
+
+
+/* ================= FLOAT ANIMATION ================= */
+
+
+
+.hero-image img{
+
+
+animation:
+
+floatImage 4s ease-in-out infinite;
+
+
+}
+
+
+
+@keyframes floatImage{
+
+
+0%{
+
+transform:translateY(0);
+
+}
+
+
+50%{
+
+transform:translateY(-20px);
+
+}
+
+
+100%{
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+
+/* ================= BUTTON EFFECT ================= */
+
+
+
+button{
+
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+
+button::before{
+
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-100%;
+
+width:100%;
+
+height:100%;
+
+
+background:
+
+rgba(255,255,255,.3);
+
+
+transition:.5s;
+
+
+}
+
+
+
+button:hover::before{
+
+
+left:100%;
+
+
+}
+
+
+
+button:hover{
+
+
+transform:scale(1.05);
+
+}
+
+
+
+
+
+/* ================= CARD ANIMATION ================= */
+
+
+.card,
+.facility,
+.program-card{
+
+
+animation:
+
+slideUp .8s ease;
+
+
+}
+
+
+
+@keyframes slideUp{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+
+/* ================= NAVBAR ANIMATION ================= */
+
+
+
+nav{
+
+
+animation:
+
+navDrop .8s ease;
+
+
+}
+
+
+
+@keyframes navDrop{
+
+
+from{
+
+transform:translateY(-100px);
+
+opacity:0;
+
+}
+
+
+
+to{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+
+}
+
+
+
+
+
+/* ================= TEXT ANIMATION ================= */
+
+
+
+.hero h1{
+
+
+animation:
+
+textAnimation 1s ease;
+
+
+}
+
+
+
+.hero p{
+
+
+animation:
+
+textAnimation 1.5s ease;
+
+
+}
+
+
+
+@keyframes textAnimation{
+
+
+from{
+
+opacity:0;
+
+transform:translateX(-50px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+
+}
+
+
+
+
+
+
+/* ================= HOVER GLOW ================= */
+
+
+.card:hover,
+.facility:hover{
+
+
+animation:
+
+glow .8s infinite alternate;
+
+
+}
+
+
+
+
+@keyframes glow{
+
+
+from{
+
+box-shadow:
+
+0 10px 25px rgba(108,92,231,.2);
+
+
+}
+
+
+
+to{
+
+
+box-shadow:
+
+0 20px 45px rgba(255,107,129,.4);
+
+
+}
+
+
+}
+
+
+
+
+
+
+/* ================= POPUP ANIMATION ================= */
+
+
+
+.popup-content{
+
+
+animation:
+
+popup .5s ease;
+
+
+}
+
+
+
+@keyframes popup{
+
+
+from{
+
+transform:scale(.5);
+
+opacity:0;
+
+}
+
+
+to{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+
+}
+
+
+
+
+
+/* ================= SCROLL EFFECT ================= */
+
+
+
+section{
+
+
+animation:
+
+fadeSection 1s ease;
+
+
+}
+
+
+
+
+@keyframes fadeSection{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+
+}
+
+
+}

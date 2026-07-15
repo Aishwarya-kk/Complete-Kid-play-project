@@ -1,0 +1,701 @@
+/* ==========================================
+   KIDVERSE COMPLETE RESPONSIVE DESIGN
+========================================== */
+
+
+/* ================= LARGE TABLETS ================= */
+
+
+@media(max-width:1200px){
+
+
+nav{
+
+    padding:18px 5%;
+
+}
+
+
+nav ul{
+
+    gap:15px;
+
+}
+
+
+.logo{
+
+    font-size:28px;
+
+}
+
+
+
+.hero{
+
+    padding:60px 5%;
+
+}
+
+
+
+.hero h1{
+
+    font-size:52px;
+
+}
+
+
+
+.hero-image img{
+
+    width:380px;
+
+    height:380px;
+
+}
+
+
+
+
+.counter{
+
+
+    margin:40px 5%;
+
+
+}
+
+
+
+
+}
+
+
+
+
+
+/* ================= TABLET ================= */
+
+
+@media(max-width:992px){
+
+
+
+/* Navbar */
+
+
+nav{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+
+nav ul{
+
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+
+}
+
+
+
+/* Hero */
+
+
+.hero,
+
+
+.teacher-hero,
+
+
+.parent-header,
+
+
+.admission-hero,
+
+
+.facility-hero{
+
+
+    flex-direction:column;
+
+    text-align:center;
+
+
+}
+
+
+
+.hero-content{
+
+    max-width:100%;
+
+}
+
+
+
+.hero h1{
+
+
+    font-size:45px;
+
+
+}
+
+
+
+.hero p{
+
+
+    font-size:20px;
+
+
+}
+
+
+
+.hero-image{
+
+
+    width:100%;
+
+    margin-top:40px;
+
+
+}
+
+
+
+.hero-image img{
+
+
+    max-width:400px;
+
+}
+
+
+
+
+
+/* Counters */
+
+
+.counter{
+
+
+    grid-template-columns:
+
+    repeat(2,1fr);
+
+
+}
+
+
+
+
+.count h1{
+
+
+    font-size:45px;
+
+
+}
+
+
+
+
+
+/* Parent dashboard */
+
+
+.parent-grid,
+
+
+.teacher-grid,
+
+
+.facility-grid,
+
+
+.about-container{
+
+
+    grid-template-columns:
+
+    repeat(2,1fr);
+
+
+}
+
+
+
+
+
+/* Admission */
+
+
+.form-grid,
+
+
+.input-row{
+
+
+    grid-template-columns:1fr;
+
+
+}
+
+
+
+}
+
+
+
+
+
+/* ================= MOBILE ================= */
+
+
+@media(max-width:600px){
+
+
+
+body{
+
+    overflow-x:hidden;
+
+}
+
+
+
+
+
+/* Navbar */
+
+
+nav{
+
+    padding:15px;
+
+}
+
+
+.logo{
+
+
+    font-size:25px;
+
+
+}
+
+
+
+nav ul{
+
+
+    flex-direction:column;
+
+
+    text-align:center;
+
+
+    width:100%;
+
+
+}
+
+
+
+nav ul li{
+
+
+    margin:8px 0;
+
+
+}
+
+
+
+
+
+/* Section */
+
+
+section{
+
+
+    padding:50px 20px;
+
+
+}
+
+
+
+section h2{
+
+
+    font-size:32px;
+
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+
+
+/* Hero */
+
+
+.hero{
+
+
+    min-height:auto;
+
+    padding:50px 20px;
+
+
+}
+
+
+.hero h1{
+
+
+    font-size:36px;
+
+
+}
+
+
+
+.hero p{
+
+
+    font-size:18px;
+
+
+}
+
+
+
+.hero button{
+
+
+    width:100%;
+
+    margin:10px 0;
+
+
+}
+
+
+
+.hero-image img{
+
+
+    width:280px;
+
+
+    height:280px;
+
+
+    border-radius:30px;
+
+
+}
+
+
+
+
+
+
+/* Cards */
+
+
+.about-container,
+
+
+.facility-grid,
+
+
+.parent-grid,
+
+
+.teacher-grid,
+
+
+.gallery-container{
+
+
+    grid-template-columns:1fr;
+
+
+}
+
+
+
+
+
+.card,
+
+.facility,
+
+.dashboard-card,
+
+.teacher-card{
+
+
+    padding:25px;
+
+
+}
+
+
+
+
+
+/* Counter */
+
+
+.counter{
+
+
+    grid-template-columns:1fr;
+
+
+    margin:20px;
+
+
+    border-radius:30px;
+
+
+}
+
+
+
+.count{
+
+
+    padding:30px;
+
+
+}
+
+
+
+.count h1{
+
+
+    font-size:40px;
+
+
+}
+
+
+
+
+
+
+/* Teacher Page */
+
+
+.teacher-hero h1,
+
+
+.parent-header h1,
+
+
+.admission-hero h1,
+
+
+.facility-hero h1{
+
+
+    font-size:35px;
+
+
+}
+
+
+
+
+.teacher-hero img,
+
+
+.parent-header img,
+
+
+.admission-hero img,
+
+
+.facility-hero img{
+
+
+    width:230px;
+
+
+    height:230px;
+
+
+    margin-top:30px;
+
+
+}
+
+
+
+
+
+
+/* Admission Form */
+
+
+.admission-container{
+
+
+    padding:25px;
+
+    border-radius:25px;
+
+
+}
+
+
+
+
+
+.admission-container input,
+
+.admission-container select,
+
+.admission-container textarea{
+
+
+    font-size:14px;
+
+
+}
+
+
+
+
+
+/* Skill box */
+
+
+.skill-box{
+
+
+    flex-direction:column;
+
+
+}
+
+
+
+
+
+/* Gallery */
+
+
+.gallery-card img{
+
+
+    height:220px;
+
+
+}
+
+
+
+
+
+/* Footer */
+
+
+footer{
+
+
+    padding:40px 20px;
+
+
+}
+
+
+footer h2{
+
+
+    font-size:28px;
+
+
+}
+
+
+
+
+}
+
+
+
+
+
+/* ================= SMALL MOBILE ================= */
+
+
+@media(max-width:380px){
+
+
+
+.hero h1{
+
+
+    font-size:30px;
+
+
+}
+
+
+
+section h2{
+
+
+    font-size:28px;
+
+
+}
+
+
+
+.hero-image img{
+
+
+    width:230px;
+
+    height:230px;
+
+
+}
+
+
+
+button{
+
+
+    font-size:15px!important;
+
+
+}
+
+
+
+}

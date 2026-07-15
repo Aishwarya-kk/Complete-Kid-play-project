@@ -1,0 +1,475 @@
+/* ==========================================
+   KIDVERSE ONLINE ADMISSION UI
+   Designed & Developed by AISHWARYA K
+   SEA College of Engineering
+========================================== */
+
+
+/* ================= HERO ================= */
+
+
+.admission-hero{
+
+
+    min-height:450px;
+
+
+    padding:70px 8%;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:space-between;
+
+
+
+    background:
+
+
+    linear-gradient(
+
+    135deg,
+
+    #6c5ce7,
+
+    #00cec9
+
+    );
+
+
+
+    color:white;
+
+
+    border-radius:
+
+
+    0 0 60px 60px;
+
+
+}
+
+
+
+.admission-hero h1{
+
+
+    font-size:55px;
+
+
+    max-width:650px;
+
+
+}
+
+
+
+.admission-hero p{
+
+
+    font-size:22px;
+
+
+    margin-top:20px;
+
+
+}
+
+
+
+.admission-hero img{
+
+
+    width:350px;
+
+
+    height:350px;
+
+
+    object-fit:cover;
+
+
+    border-radius:50%;
+
+
+    border:10px solid white;
+
+
+    box-shadow:
+
+
+    0 25px 60px rgba(0,0,0,.3);
+
+
+}
+
+
+
+
+
+
+/* ================= FORM CONTAINER ================= */
+
+
+.admission-container{
+
+
+    max-width:1000px;
+
+
+    margin:auto;
+
+
+    background:white;
+
+
+    padding:50px;
+
+
+    border-radius:40px;
+
+
+    box-shadow:
+
+
+    0 30px 70px rgba(0,0,0,.12);
+
+
+}
+
+
+
+
+
+.admission-container h3{
+
+
+    margin-top:35px;
+
+
+    margin-bottom:20px;
+
+
+    color:#6c5ce7;
+
+
+    font-size:25px;
+
+
+}
+
+
+
+
+
+
+
+/* ================= GRID ================= */
+
+
+
+.form-grid{
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+
+    repeat(2,1fr);
+
+
+    gap:25px;
+
+
+}
+
+
+
+
+
+.admission-container input,
+
+.admission-container select,
+
+.admission-container textarea{
+
+
+    width:100%;
+
+
+    padding:16px;
+
+
+    border-radius:18px;
+
+
+    border:1px solid #ddd;
+
+
+    outline:none;
+
+
+    font-size:16px;
+
+
+    font-family:'Fredoka';
+
+
+}
+
+
+
+
+.admission-container input:focus,
+
+.admission-container select:focus,
+
+.admission-container textarea:focus{
+
+
+    border-color:#6c5ce7;
+
+
+}
+
+
+
+
+
+
+/* ================= UPLOAD ================= */
+
+
+
+.upload-box{
+
+
+    background:#f6f7ff;
+
+
+    padding:25px;
+
+
+    border-radius:25px;
+
+
+    display:grid;
+
+
+    gap:15px;
+
+
+}
+
+
+
+.upload-box label{
+
+
+    color:#6c5ce7;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+
+
+.upload-box input{
+
+
+    background:white;
+
+
+}
+
+
+
+
+
+
+
+/* ================= CHECKBOX ================= */
+
+
+
+.agreement{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:15px;
+
+
+    margin:30px 0;
+
+
+}
+
+
+
+.agreement input{
+
+
+    width:20px;
+
+
+    height:20px;
+
+
+}
+
+
+
+
+
+/* ================= BUTTON ================= */
+
+
+.admission-container button{
+
+
+    width:100%;
+
+
+    padding:18px;
+
+
+    border:none;
+
+
+    border-radius:35px;
+
+
+    background:
+
+
+    linear-gradient(
+
+    135deg,
+
+    #ff6b81,
+
+    #6c5ce7
+
+    );
+
+
+
+    color:white;
+
+
+    font-size:18px;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.admission-container button:hover{
+
+
+    transform:translateY(-5px);
+
+
+    box-shadow:
+
+
+    0 15px 35px rgba(108,92,231,.4);
+
+
+}
+
+
+
+
+
+
+
+/* ================= MOBILE ================= */
+
+
+
+@media(max-width:800px){
+
+
+
+.admission-hero{
+
+
+    flex-direction:column;
+
+
+    text-align:center;
+
+
+}
+
+
+
+.admission-hero h1{
+
+
+    font-size:38px;
+
+
+}
+
+
+
+.admission-hero img{
+
+
+    width:250px;
+
+
+    height:250px;
+
+
+    margin-top:30px;
+
+
+}
+
+
+
+.form-grid{
+
+
+    grid-template-columns:1fr;
+
+
+}
+
+
+
+.admission-container{
+
+
+    padding:25px;
+
+
+}
+
+
+
+}
